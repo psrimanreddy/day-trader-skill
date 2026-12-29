@@ -1,0 +1,4 @@
+# Your own rules, holdings and orders live in trader/. This repository is public: never commit them.
+/trader/
+__pycache__/
+*.pyc
